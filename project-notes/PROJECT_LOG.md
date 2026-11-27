@@ -3,7 +3,7 @@
 Keep this up to date as you go — a few lines per work session is enough. It's much harder to reconstruct at the end.
 
 **Team name:**
-**Startup name:**
+NorthLine OL
 **Live site link:**
 
 ---

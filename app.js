@@ -134,7 +134,78 @@
   searchBox.addEventListener("input", renderListings);
 
   // ----------------------------------------------------------
-  // 5. Start up.
+  // 5. Network effect comparison.
+  // ----------------------------------------------------------
+  const networkGrid = document.getElementById("network-grid");
+
+  NETWORK_EFFECTS.forEach(function (effect) {
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const title = document.createElement("h2");
+    title.textContent = effect.users;
+
+    const text = document.createElement("p");
+    text.textContent = effect.description;
+
+    const drills = document.createElement("p");
+    drills.textContent = effect.drills;
+
+    const coaches = document.createElement("p");
+    coaches.textContent = effect.coaches;
+
+    const competitions = document.createElement("p");
+    competitions.textContent = effect.competitions;
+
+    card.append(title, text, drills, coaches, competitions);
+    networkGrid.appendChild(card);
+  });
+
+  // ----------------------------------------------------------
+  // 6. Training plan identification tool.
+  // ----------------------------------------------------------
+  const trainingForm = document.getElementById("training-form");
+  const trainingResult = document.getElementById("training-result");
+
+  trainingForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const goal = document.getElementById("training-goal").value;
+    const experience = document.getElementById("experience-level").value;
+    const recommendation = TRAINING_RECOMMENDATIONS[goal];
+    const experienceLabels = {
+      beginner: "Start with controlled repetition and technique fundamentals.",
+      developing: "Combine focused repetitions with live competition and film review.",
+      advanced: "Prioritize combine testing, detailed film adjustments, and game-speed pressure."
+    };
+
+    trainingResult.replaceChildren();
+
+    const title = document.createElement("h2");
+    title.textContent = recommendation.title;
+
+    const summary = document.createElement("p");
+    summary.textContent = recommendation.description;
+
+    const level = document.createElement("p");
+    level.textContent = experienceLabels[experience];
+
+    const drillTitle = document.createElement("h3");
+    drillTitle.textContent = "Suggested drills";
+
+    const drillList = document.createElement("ul");
+    recommendation.drills.forEach(function (drill) {
+      const item = document.createElement("li");
+      item.textContent = drill;
+      drillList.appendChild(item);
+    });
+
+    trainingResult.append(title, summary, level, drillTitle, drillList);
+    trainingResult.hidden = false;
+  });
+
+  // ----------------------------------------------------------
+  // 7. Start up.
   // ----------------------------------------------------------
   renderListings();
   showView();

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>YourStartup</title>
-  <meta name="description" content="A student startup prototype for BSAD 281.">
+  <title>NorthLine OL</title>
+  <meta name="description" content="Toronto offensive lineman training for U SPORTS athletes preparing for the CFL combine.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,10 +14,12 @@
        Each link points to a "view" further down the page (#home, #explore, #about).
        ========================================================= -->
   <header class="site-header">
-    <a class="brand" href="#home" id="brand-name">YourStartup</a>
+    <a class="brand" href="#home" id="brand-name">NorthLine OL</a>
     <nav aria-label="Main">
       <a href="#home">Home</a>
       <a href="#explore">Explore</a>
+      <a href="#tool">Identify Training</a>
+      <a href="#network">Network</a>
       <a href="#about">About</a>
     </nav>
   </header>
@@ -29,27 +31,35 @@
          ======================================================= -->
     <section id="home" data-view>
       <div class="hero">
-        <p class="eyebrow">Prototype</p>
-        <h1 id="tagline">One sentence that says what your startup does.</h1>
-        <p class="lead" id="pitch">
-          Who is your customer, what problem do they have, and why is your
-          solution better than what they use today?
-        </p>
-        <a class="button" href="#explore">See it in action</a>
+        <div class="hero-copy">
+          <p class="eyebrow">Toronto, Ontario | CFL Combine Preparation</p>
+          <h1 id="tagline">Pro-level offensive line development for U SPORTS athletes.</h1>
+          <p class="lead" id="pitch">
+            NorthLine OL gives Canadian university offensive linemen the focused coaching,
+            measurable testing, and competitive reps they need to perform at the CFL combine.
+          </p>
+          <p class="muted">Training principles inspired by modern offensive line development, including Duke Merryweather's Mastermind OL approach.</p>
+          <a class="button" href="#explore">See it in action</a>
+        </div>
+        <div class="hero-visual" aria-label="CFL and offensive line training imagery">
+          <img class="cfl-logo" src="assets/cfl-logo.svg" alt="Canadian Football League logo">
+          <img class="lineman-photo" src="assets/offensive-lineman.jpg" alt="American football offensive lineman">
+          <span class="image-credit">Photo: Wikimedia Commons</span>
+        </div>
       </div>
 
       <div class="steps">
         <div class="card">
-          <h2>1. Step one</h2>
-          <p>Describe the first thing a customer does.</p>
+          <h2>1. Assess</h2>
+          <p>Test athletic measurements and identify each lineman's technical priorities.</p>
         </div>
         <div class="card">
-          <h2>2. Step two</h2>
-          <p>Describe what happens next.</p>
+          <h2>2. Train</h2>
+          <p>Build technique and combine performance through structured position drills.</p>
         </div>
         <div class="card">
-          <h2>3. Step three</h2>
-          <p>Describe the result the customer gets.</p>
+          <h2>3. Compete</h2>
+          <p>Apply skills in live competition and prepare confidently for the CFL combine.</p>
         </div>
       </div>
     </section>
@@ -72,12 +82,50 @@
     </section>
 
     <!-- =======================================================
-         VIEW 3: ABOUT — your team and your story.
+         VIEW 3: NETWORK — how the product improves with more users.
+         ======================================================= -->
+    <section id="network" data-view hidden>
+      <h1>How the network gets stronger</h1>
+      <p class="muted">More athletes create more drills, competition, coaching insight, and meaningful performance comparisons.</p>
+      <div class="steps" id="network-grid"></div>
+    </section>
+
+    <!-- =======================================================
+         VIEW 4: TOOL — recommend a training plan.
+         ======================================================= -->
+    <section id="tool" data-view hidden>
+      <h1>Find your training plan</h1>
+      <p class="muted">Choose a primary goal and experience level for a recommended offensive line training focus.</p>
+
+      <form class="tool-form" id="training-form">
+        <label for="training-goal">Primary goal</label>
+        <select id="training-goal" name="goal">
+          <option value="combine">Prepare for the CFL combine</option>
+          <option value="pass-protection">Improve pass protection</option>
+          <option value="run-blocking">Improve run blocking</option>
+          <option value="general">Build a complete skill set</option>
+        </select>
+
+        <label for="experience-level">Experience level</label>
+        <select id="experience-level" name="experience">
+          <option value="beginner">Early university / foundational</option>
+          <option value="developing">Developing U SPORTS athlete</option>
+          <option value="advanced">Experienced / combine-ready</option>
+        </select>
+
+        <button class="button" type="submit">Get recommendation</button>
+      </form>
+
+      <div class="card tool-result" id="training-result" aria-live="polite" hidden></div>
+    </section>
+
+    <!-- =======================================================
+         VIEW 5: ABOUT — your team and your story.
          ======================================================= -->
     <section id="about" data-view hidden>
       <h1>About us</h1>
-      <p>Tell the story of why your team started this company.</p>
-      <p>Use first names only, or no names at all — this site is public.</p>
+      <p>NorthLine OL was created to give Canadian university offensive linemen in U SPORTS a dedicated place to prepare for the CFL combine.</p>
+      <p>Our Toronto training centre brings together offensive line coaching, combine testing, competition, and film review that are difficult to find in one program.</p>
     </section>
 
   </main>
