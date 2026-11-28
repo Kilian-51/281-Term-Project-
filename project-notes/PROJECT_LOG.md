@@ -2,9 +2,9 @@
 
 Keep this up to date as you go — a few lines per work session is enough. It's much harder to reconstruct at the end.
 
-**Team name:**
+Kilian kelly
 NorthLine OL
-**Live site link:**
+
 
 ---
 
@@ -41,5 +41,8 @@ Everything we wanted but faked or left out — real logins, a real database, pay
 ## Reflection (fill in at the end)
 
 1. What surprised you most about building software with AI?
+It was not as hard as  I excpected, I always viewed coding as a daunting task that was levels beyond me. 
 2. Which parts were easy, and which were hard? Why do you think that is?
+The part that I am finding the hardest is saving everything correctly, ultimately just navigating this as it is all new for me. 
 3. If a competitor had the same AI tool, how long would it take them to copy your site?
+I would assume close to the same amount, maybe less because they have seen what I did. 
